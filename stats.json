@@ -1,26 +1,26 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-03T17:24:24.754567+00:00",
+  "generated_at": "2026-11-10T17:20:52.802773+00:00",
   "has_data": true,
   "note": "DVOA is not included \u2014 no public data source exists for it. Enter manually.",
   "teams": {
     "ARI": {
-      "epa_per_play_off": -0.022,
+      "epa_per_play_off": -0.036,
       "epa_per_play_def": 0.073,
       "success_rate_off": 47.2,
-      "success_rate_allowed": 45.7,
-      "any_a_off": 4.77,
-      "plays_off": 549,
-      "plays_def": 477
+      "success_rate_allowed": 46.9,
+      "any_a_off": 4.71,
+      "plays_off": 600,
+      "plays_def": 535
     },
     "LAC": {
-      "epa_per_play_off": -0.256,
-      "epa_per_play_def": -0.04,
-      "success_rate_off": 39.3,
-      "success_rate_allowed": 46.2,
-      "any_a_off": 3.46,
-      "plays_off": 428,
-      "plays_def": 409
+      "epa_per_play_off": -0.245,
+      "epa_per_play_def": 0.003,
+      "success_rate_off": 39.0,
+      "success_rate_allowed": 47.1,
+      "any_a_off": 3.49,
+      "plays_off": 497,
+      "plays_def": 473
     },
     "PIT": {
       "epa_per_play_off": -0.027,
@@ -32,202 +32,202 @@
       "plays_def": 486
     },
     "ATL": {
-      "epa_per_play_off": -0.095,
-      "epa_per_play_def": -0.035,
-      "success_rate_off": 46.4,
-      "success_rate_allowed": 47.6,
-      "any_a_off": 4.7,
-      "plays_off": 470,
-      "plays_def": 519
+      "epa_per_play_off": -0.073,
+      "epa_per_play_def": 0.002,
+      "success_rate_off": 47.0,
+      "success_rate_allowed": 48.5,
+      "any_a_off": 4.67,
+      "plays_off": 525,
+      "plays_def": 573
     },
     "IND": {
-      "epa_per_play_off": -0.115,
-      "epa_per_play_def": 0.065,
-      "success_rate_off": 47.7,
-      "success_rate_allowed": 46.6,
-      "any_a_off": 3.47,
-      "plays_off": 514,
-      "plays_def": 453
+      "epa_per_play_off": -0.125,
+      "epa_per_play_def": 0.075,
+      "success_rate_off": 47.5,
+      "success_rate_allowed": 47.0,
+      "any_a_off": 3.49,
+      "plays_off": 573,
+      "plays_def": 523
     },
     "BAL": {
-      "epa_per_play_off": 0.023,
-      "epa_per_play_def": 0.013,
-      "success_rate_off": 51.9,
-      "success_rate_allowed": 46.8,
-      "any_a_off": 6.3,
-      "plays_off": 474,
-      "plays_def": 498
+      "epa_per_play_off": -0.015,
+      "epa_per_play_def": 0.017,
+      "success_rate_off": 50.4,
+      "success_rate_allowed": 46.7,
+      "any_a_off": 5.72,
+      "plays_off": 528,
+      "plays_def": 553
     },
     "BUF": {
-      "epa_per_play_off": 0.173,
-      "epa_per_play_def": 0.063,
-      "success_rate_off": 53.4,
-      "success_rate_allowed": 49.5,
-      "any_a_off": 7.28,
-      "plays_off": 429,
-      "plays_def": 459
+      "epa_per_play_off": 0.14,
+      "epa_per_play_def": -0.01,
+      "success_rate_off": 52.2,
+      "success_rate_allowed": 48.2,
+      "any_a_off": 6.9,
+      "plays_off": 504,
+      "plays_def": 504
     },
     "HOU": {
-      "epa_per_play_off": 0.027,
-      "epa_per_play_def": 0.031,
-      "success_rate_off": 47.5,
-      "success_rate_allowed": 47.4,
-      "any_a_off": 7.09,
-      "plays_off": 425,
-      "plays_def": 443
+      "epa_per_play_off": 0.06,
+      "epa_per_play_def": 0.003,
+      "success_rate_off": 48.3,
+      "success_rate_allowed": 46.1,
+      "any_a_off": 7.6,
+      "plays_off": 489,
+      "plays_def": 512
     },
     "CHI": {
-      "epa_per_play_off": 0.063,
-      "epa_per_play_def": -0.024,
+      "epa_per_play_off": 0.037,
+      "epa_per_play_def": -0.049,
       "success_rate_off": 50.2,
-      "success_rate_allowed": 45.3,
-      "any_a_off": 5.86,
-      "plays_off": 566,
-      "plays_def": 408
+      "success_rate_allowed": 45.0,
+      "any_a_off": 5.6,
+      "plays_off": 624,
+      "plays_def": 473
     },
     "CAR": {
-      "epa_per_play_off": 0.031,
-      "epa_per_play_def": 0.029,
-      "success_rate_off": 46.3,
-      "success_rate_allowed": 48.1,
-      "any_a_off": 5.83,
-      "plays_off": 462,
-      "plays_def": 453
+      "epa_per_play_off": 0.042,
+      "epa_per_play_def": 0.03,
+      "success_rate_off": 46.4,
+      "success_rate_allowed": 48.5,
+      "any_a_off": 5.86,
+      "plays_off": 524,
+      "plays_def": 518
     },
     "CLE": {
-      "epa_per_play_off": -0.079,
-      "epa_per_play_def": -0.017,
-      "success_rate_off": 45.6,
-      "success_rate_allowed": 46.2,
-      "any_a_off": 5.14,
-      "plays_off": 478,
-      "plays_def": 496
+      "epa_per_play_off": -0.084,
+      "epa_per_play_def": -0.02,
+      "success_rate_off": 44.6,
+      "success_rate_allowed": 46.4,
+      "any_a_off": 5.39,
+      "plays_off": 547,
+      "plays_def": 567
     },
     "JAX": {
-      "epa_per_play_off": 0.161,
-      "epa_per_play_def": -0.099,
-      "success_rate_off": 50.7,
-      "success_rate_allowed": 44.4,
-      "any_a_off": 7.72,
-      "plays_off": 408,
-      "plays_def": 412
+      "epa_per_play_off": 0.148,
+      "epa_per_play_def": -0.128,
+      "success_rate_off": 50.1,
+      "success_rate_allowed": 43.6,
+      "any_a_off": 7.96,
+      "plays_off": 463,
+      "plays_def": 466
     },
     "DAL": {
-      "epa_per_play_off": 0.091,
-      "epa_per_play_def": 0.126,
+      "epa_per_play_off": 0.097,
+      "epa_per_play_def": 0.091,
       "success_rate_off": 50.3,
-      "success_rate_allowed": 49.4,
-      "any_a_off": 6.24,
-      "plays_off": 515,
-      "plays_def": 508
+      "success_rate_allowed": 49.0,
+      "any_a_off": 6.56,
+      "plays_off": 585,
+      "plays_def": 567
     },
     "NYG": {
-      "epa_per_play_off": 0.013,
-      "epa_per_play_def": 0.011,
-      "success_rate_off": 46.7,
-      "success_rate_allowed": 47.3,
-      "any_a_off": 5.54,
-      "plays_off": 456,
-      "plays_def": 410
+      "epa_per_play_off": 0.003,
+      "epa_per_play_def": -0.03,
+      "success_rate_off": 44.9,
+      "success_rate_allowed": 44.7,
+      "any_a_off": 5.44,
+      "plays_off": 519,
+      "plays_def": 476
     },
     "DEN": {
-      "epa_per_play_off": -0.022,
-      "epa_per_play_def": -0.023,
-      "success_rate_off": 42.5,
-      "success_rate_allowed": 45.4,
-      "any_a_off": 5.47,
-      "plays_off": 452,
-      "plays_def": 546
+      "epa_per_play_off": -0.014,
+      "epa_per_play_def": -0.008,
+      "success_rate_off": 43.5,
+      "success_rate_allowed": 45.6,
+      "any_a_off": 5.49,
+      "plays_off": 517,
+      "plays_def": 608
     },
     "KC": {
-      "epa_per_play_off": 0.126,
-      "epa_per_play_def": -0.034,
-      "success_rate_off": 52.7,
-      "success_rate_allowed": 44.3,
-      "any_a_off": 7.18,
-      "plays_off": 421,
-      "plays_def": 440
+      "epa_per_play_off": 0.131,
+      "epa_per_play_def": -0.067,
+      "success_rate_off": 54.2,
+      "success_rate_allowed": 44.4,
+      "any_a_off": 7.24,
+      "plays_off": 485,
+      "plays_def": 502
     },
     "MIN": {
-      "epa_per_play_off": -0.096,
-      "epa_per_play_def": -0.169,
-      "success_rate_off": 42.0,
-      "success_rate_allowed": 40.1,
-      "any_a_off": 5.03,
-      "plays_off": 402,
-      "plays_def": 406
+      "epa_per_play_off": -0.162,
+      "epa_per_play_def": -0.149,
+      "success_rate_off": 41.4,
+      "success_rate_allowed": 41.0,
+      "any_a_off": 4.52,
+      "plays_off": 447,
+      "plays_def": 481
     },
     "GB": {
-      "epa_per_play_off": 0.005,
-      "epa_per_play_def": -0.069,
-      "success_rate_off": 43.3,
-      "success_rate_allowed": 47.5,
-      "any_a_off": 6.51,
-      "plays_off": 490,
-      "plays_def": 530
+      "epa_per_play_off": 0.038,
+      "epa_per_play_def": -0.076,
+      "success_rate_off": 44.1,
+      "success_rate_allowed": 47.8,
+      "any_a_off": 6.99,
+      "plays_off": 555,
+      "plays_def": 592
     },
     "MIA": {
-      "epa_per_play_off": -0.045,
-      "epa_per_play_def": 0.131,
-      "success_rate_off": 40.8,
-      "success_rate_allowed": 55.4,
-      "any_a_off": 4.71,
-      "plays_off": 397,
-      "plays_def": 399
+      "epa_per_play_off": -0.064,
+      "epa_per_play_def": 0.116,
+      "success_rate_off": 39.9,
+      "success_rate_allowed": 54.4,
+      "any_a_off": 4.55,
+      "plays_off": 446,
+      "plays_def": 454
     },
     "LV": {
-      "epa_per_play_off": 0.017,
-      "epa_per_play_def": 0.078,
-      "success_rate_off": 48.6,
-      "success_rate_allowed": 54.1,
-      "any_a_off": 7.21,
-      "plays_off": 502,
-      "plays_def": 492
+      "epa_per_play_off": -0.015,
+      "epa_per_play_def": 0.092,
+      "success_rate_off": 48.1,
+      "success_rate_allowed": 54.5,
+      "any_a_off": 6.84,
+      "plays_off": 549,
+      "plays_def": 558
     },
     "SEA": {
-      "epa_per_play_off": -0.054,
-      "epa_per_play_def": -0.087,
-      "success_rate_off": 44.5,
-      "success_rate_allowed": 42.1,
-      "any_a_off": 5.56,
-      "plays_off": 501,
-      "plays_def": 475
+      "epa_per_play_off": -0.04,
+      "epa_per_play_def": -0.096,
+      "success_rate_off": 45.8,
+      "success_rate_allowed": 42.6,
+      "any_a_off": 5.68,
+      "plays_off": 559,
+      "plays_def": 526
     },
     "NE": {
-      "epa_per_play_off": 0.063,
-      "epa_per_play_def": 0.009,
-      "success_rate_off": 49.3,
-      "success_rate_allowed": 48.7,
-      "any_a_off": 6.97,
-      "plays_off": 485,
-      "plays_def": 470
+      "epa_per_play_off": 0.041,
+      "epa_per_play_def": 0.043,
+      "success_rate_off": 49.4,
+      "success_rate_allowed": 49.0,
+      "any_a_off": 6.56,
+      "plays_off": 547,
+      "plays_def": 535
     },
     "DET": {
-      "epa_per_play_off": 0.113,
-      "epa_per_play_def": 0.11,
-      "success_rate_off": 52.2,
-      "success_rate_allowed": 51.1,
-      "any_a_off": 7.51,
-      "plays_off": 462,
-      "plays_def": 470
+      "epa_per_play_off": 0.102,
+      "epa_per_play_def": 0.08,
+      "success_rate_off": 51.6,
+      "success_rate_allowed": 49.3,
+      "any_a_off": 7.13,
+      "plays_off": 517,
+      "plays_def": 519
     },
     "NO": {
       "epa_per_play_off": -0.037,
-      "epa_per_play_def": 0.075,
-      "success_rate_off": 45.4,
-      "success_rate_allowed": 54.7,
-      "any_a_off": 5.27,
-      "plays_off": 458,
-      "plays_def": 439
+      "epa_per_play_def": 0.049,
+      "success_rate_off": 45.7,
+      "success_rate_allowed": 52.4,
+      "any_a_off": 5.33,
+      "plays_off": 529,
+      "plays_def": 508
     },
     "NYJ": {
-      "epa_per_play_off": 0.044,
-      "epa_per_play_def": 0.023,
-      "success_rate_off": 51.2,
-      "success_rate_allowed": 50.9,
-      "any_a_off": 6.37,
-      "plays_off": 463,
-      "plays_def": 499
+      "epa_per_play_off": 0.003,
+      "epa_per_play_def": 0.039,
+      "success_rate_off": 50.5,
+      "success_rate_allowed": 52.4,
+      "any_a_off": 5.93,
+      "plays_off": 525,
+      "plays_def": 563
     },
     "TEN": {
       "epa_per_play_off": -0.088,
@@ -239,58 +239,58 @@
       "plays_def": 523
     },
     "LA": {
-      "epa_per_play_off": 0.046,
-      "epa_per_play_def": -0.103,
-      "success_rate_off": 54.4,
-      "success_rate_allowed": 46.0,
-      "any_a_off": 6.11,
-      "plays_off": 522,
-      "plays_def": 491
+      "epa_per_play_off": 0.041,
+      "epa_per_play_def": -0.111,
+      "success_rate_off": 54.0,
+      "success_rate_allowed": 45.3,
+      "any_a_off": 5.91,
+      "plays_off": 594,
+      "plays_def": 548
     },
     "SF": {
-      "epa_per_play_off": 0.177,
-      "epa_per_play_def": -0.043,
-      "success_rate_off": 58.9,
-      "success_rate_allowed": 45.6,
-      "any_a_off": 8.17,
-      "plays_off": 401,
-      "plays_def": 434
+      "epa_per_play_off": 0.18,
+      "epa_per_play_def": -0.073,
+      "success_rate_off": 58.7,
+      "success_rate_allowed": 45.3,
+      "any_a_off": 8.16,
+      "plays_off": 467,
+      "plays_def": 481
     },
     "TB": {
-      "epa_per_play_off": -0.094,
-      "epa_per_play_def": -0.158,
-      "success_rate_off": 46.6,
-      "success_rate_allowed": 42.9,
+      "epa_per_play_off": -0.107,
+      "epa_per_play_def": -0.164,
+      "success_rate_off": 46.2,
+      "success_rate_allowed": 43.7,
       "any_a_off": 3.37,
-      "plays_off": 491,
-      "plays_def": 457
+      "plays_off": 556,
+      "plays_def": 515
     },
     "CIN": {
-      "epa_per_play_off": 0.115,
-      "epa_per_play_def": -0.008,
-      "success_rate_off": 54.9,
-      "success_rate_allowed": 50.3,
-      "any_a_off": 7.31,
-      "plays_off": 430,
-      "plays_def": 437
+      "epa_per_play_off": 0.142,
+      "epa_per_play_def": 0.005,
+      "success_rate_off": 55.2,
+      "success_rate_allowed": 50.6,
+      "any_a_off": 7.57,
+      "plays_off": 484,
+      "plays_def": 492
     },
     "WAS": {
-      "epa_per_play_off": -0.009,
-      "epa_per_play_def": 0.028,
-      "success_rate_off": 43.7,
-      "success_rate_allowed": 48.9,
-      "any_a_off": 6.01,
-      "plays_off": 435,
-      "plays_def": 444
+      "epa_per_play_off": -0.029,
+      "epa_per_play_def": 0.024,
+      "success_rate_off": 43.1,
+      "success_rate_allowed": 49.2,
+      "any_a_off": 6.08,
+      "plays_off": 492,
+      "plays_def": 516
     },
     "PHI": {
-      "epa_per_play_off": -0.127,
-      "epa_per_play_def": 0.102,
-      "success_rate_off": 40.6,
-      "success_rate_allowed": 47.6,
-      "any_a_off": 4.28,
-      "plays_off": 478,
-      "plays_def": 527
+      "epa_per_play_off": -0.146,
+      "epa_per_play_def": 0.084,
+      "success_rate_off": 39.2,
+      "success_rate_allowed": 45.9,
+      "any_a_off": 4.07,
+      "plays_off": 544,
+      "plays_def": 590
     }
   }
 }
